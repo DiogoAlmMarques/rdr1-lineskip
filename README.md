@@ -68,7 +68,7 @@ Open an issue on this page. Say which cutscene it was and attach `LineSkip.log`.
 ## See also
 
 - [MapMarkers](https://github.com/DiogoAlmMarques/rdr1-mapmarkers): treasures, hideouts, Strangers and more on the map.
-- [HorseLoot](https://github.com/DiogoAlmMarques/rdr1-horseloot): loots bodies and picks plants while you ride.
+- [AutoLoot](https://github.com/DiogoAlmMarques/rdr1-autoloot): loots bodies and picks plants when you go near them.
 
 ## Build from source
 
