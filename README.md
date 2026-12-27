@@ -4,7 +4,9 @@
 
 **A mod for Red Dead Redemption 1 on PC that skips one line of a cutscene at a time, instead of the whole cutscene.**
 
-> **Early test version, 0.2.0.** It has not been tried in the game yet, so there is no download for now. The code is here for anyone who wants to look or build it. Jumping inside a cutscene could freeze it or look wrong for a moment. Back up your saves.
+> **Beta, version 0.2.1.** Seen working in the game: line after line skipped in a cutscene, with the voices carrying on each time. Only one cutscene has been tried so far, so another one could still freeze or look wrong for a moment. Back up your saves, and please report what you find.
+
+**[Download the latest version](../../releases/latest)**
 
 For single player, made for the Steam version of the game.
 
@@ -14,6 +16,7 @@ The game only lets you skip a cutscene completely. With LineSkip, one press skip
 
 - The scene jumps to the next line, and the voices carry on from there.
 - Long moments without talking are never skipped.
+- A press just as a line ends does nothing, so you never lose the next line by accident.
 - The game's own skip still works, so you can still skip a whole scene.
 - A small hint in the bottom right corner says "Skip line" with the button. It shows when a scene starts and after any press, and only while there is a line to skip.
 
@@ -22,8 +25,6 @@ It works with the full cutscenes of the game, not with people talking while you 
 *The picture on this page is an illustration, not a screenshot.*
 
 ## Install
-
-There is no download yet. It will be on this page once it has been tested. Until then you can [build it yourself](#build-from-source).
 
 **Back up your saved games first.**
 
@@ -70,6 +71,8 @@ Open an issue on this page. Say which cutscene it was and attach `LineSkip.log`.
 - [HorseLoot](https://github.com/DiogoAlmMarques/rdr1-horseloot): loots bodies and picks plants while you ride.
 
 ## Build from source
+
+Only needed if you want to change the mod yourself.
 
 1. Install Visual Studio 2022 Build Tools with the *Desktop development with C++* workload.
 2. Get the MIT-licensed [RedHook SDK](https://github.com/K3rhos/RedHookSDK) by K3rhos.

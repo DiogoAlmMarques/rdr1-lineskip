@@ -41,8 +41,9 @@ static float Target(char* m, const Look& l) {                                   
     if (other >= 0 && other < show) std::swap(show, other);                      // showing comes before hiding in the game's numbering
     float last = -1, end = -1, next = -1;
     for (int i = 0; i < n; i++) {
-        if (s[i].id == show) { if (s[i].t <= l.time + 0.15f) last = (std::max)(last, s[i].t); else if (next < 0 || s[i].t < next) next = s[i].t; }
-        else if (s[i].t > l.time + 0.15f && (end < 0 || s[i].t < end)) end = s[i].t;
+        if (s[i].id == show) { if (s[i].t <= l.time + 0.05f) last = (std::max)(last, s[i].t); else if (next < 0 || s[i].t < next) next = s[i].t; }
+        else if (s[i].t > l.time + 0.05f &&                        // a press just before a line ends does nothing, so the next line is never lost
+            (end < 0 || s[i].t < end)) end = s[i].t;
     }
     bool talking = last >= 0 && (other < 0 || (end >= 0 && (next < 0 || end <= next + 0.05f)));
     float to = -1;
@@ -91,7 +92,7 @@ static void Hint(const char* key, int font, float a) {                          
 static void Script() {
     g_Name = "LineSkip"; g_Exe = (char*)GetModuleHandleA(nullptr);
     int key = Cfg("Key", VK_RIGHT), pad = Cfg("ControllerButton", 0x0200), hint = Cfg("Hint", 1), font = Cfg("HintFont", 0); uint64_t scene = 0; float glow = 0; bool shown = false; bool known = KnownGame();
-    Log("--- LineSkip 0.2.0 started, game version %s", known ? "known" : "NOT known, so it does nothing");
+    Log("--- LineSkip 0.2.1 started, game version %s", known ? "known" : "NOT known, so it does nothing");
     int state = -1; uint64_t beat = GetTickCount64(), jumped = 0; bool told = false;
     for (;;) {
         uint64_t now = GetTickCount64(); bool hit = Tap(key); hit |= PadTap((WORD)pad);
