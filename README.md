@@ -1,3 +1,5 @@
+![LineSkip: skip one line of a cutscene, not the whole cutscene](images/lineskip-cover.jpg)
+
 # LineSkip
 
 **A mod for Red Dead Redemption 1 on PC that skips one line of a cutscene at a time, instead of the whole cutscene.**
@@ -16,6 +18,8 @@ The game only lets you skip a cutscene completely. With LineSkip, one press skip
 - A small hint in the bottom right corner says "Skip line" with the button. It shows when a scene starts and after any press, and only while there is a line to skip.
 
 It works with the full cutscenes of the game, not with people talking while you ride or walk.
+
+*The picture on this page is an illustration, not a screenshot.*
 
 ## Install
 
@@ -74,7 +78,7 @@ Open an issue on this page. Say which cutscene it was and attach `LineSkip.log`.
 ## Credits
 
 - **K3rhos** for RedHook and the RedHook SDK
-- Mod by **Diogo Marques**, with code made with the help of AI
+- Mod by **Diogo Marques**, with code and pictures made with the help of AI
 
 ## Licence
 
